@@ -1,0 +1,601 @@
+text,label,source
+Really bad camera and choppy gameplay,0,handwritten
+The product was dull and overpriced,0,generated
+The teacher was unreliable and awful,0,generated
+"Useless customer support, nobody answered my emails",0,handwritten
+What a amazing service,1,generated
+The story was beautiful,1,generated
+The story was gripping and the ending was perfect,1,handwritten
+The show was noisy and annoying,0,generated
+"This laptop is slow, heavy and keeps crashing",0,handwritten
+The course was friendly and tasty,1,generated
+"Great sound, great battery, great price",1,handwritten
+"Awful gift, my mother was disappointed",0,handwritten
+The new episode was dull and full of mistakes,0,handwritten
+"Unreliable coffee, I would not recommend it",0,generated
+"Useless room, I would not recommend it",0,generated
+The laptop was smooth,1,generated
+Cheerful atmosphere and tasty coffee,1,handwritten
+The story was inspiring,1,generated
+The product was lovely and amazing,1,generated
+"The park was dirty, crowded and smelly",0,handwritten
+"Great phone, the battery lasts all day and the camera is amazing",1,handwritten
+"I really disliked the phone, it was unreliable",0,generated
+"I really disliked the hotel, it was terrible",0,generated
+"I really disliked the laptop, it was unpleasant",0,generated
+The course was stale and disgusting,0,generated
+"Cheap phone, I would not recommend it",0,generated
+Delivery was late and the box was damaged,0,handwritten
+"Outstanding delivery, I would recommend it",1,generated
+The laptop was cheap and confusing,0,generated
+The book was dreadful and uncomfortable,0,generated
+"Dreadful app, I would not recommend it",0,generated
+"Fantastic story, I would recommend it",1,generated
+"The dessert was stale, I did not enjoy it",0,handwritten
+The food was brilliant,1,generated
+The service was reliable and beautiful,1,generated
+The hotel was stale,0,generated
+The laptop was fresh and reliable,1,generated
+What a unpleasant laptop,0,generated
+The restaurant was boring and ugly,0,generated
+The laptop was fantastic and enjoyable,1,generated
+The app was stale and cold,0,generated
+The update made everything faster and better,1,handwritten
+The course was disgusting and worthless,0,generated
+The show was dirty,0,generated
+"Pleasantly surprised, the quality is far better than expected",1,handwritten
+What a helpful hotel,1,generated
+The camera was disgusting and horrible,0,generated
+"Unreliable, expensive and poorly made",0,handwritten
+"What a disappointing experience, I will never come back",0,handwritten
+The service was horrible and worthless,0,generated
+"I really enjoyed the story, it was brilliant",1,generated
+The teacher was helpful and fabulous,1,generated
+Hard to install and does not work properly,0,handwritten
+"I really disliked the delivery, it was unpleasant",0,generated
+The hotel was poor,0,generated
+"I really enjoyed the course, it was beautiful",1,generated
+"Friendly book, I would recommend it",1,generated
+"Lovely phone, I would recommend it",1,generated
+"I really enjoyed the coffee, it was fantastic",1,generated
+What a fantastic book,1,generated
+I regret going to the concert,0,handwritten
+"Superb laptop, I would recommend it",1,generated
+"Helpful concert, I would recommend it",1,generated
+"I really disliked the concert, it was horrible",0,generated
+The laptop was rude,0,generated
+The story was confusing and the ending was disappointing,0,handwritten
+The hotel was useless,0,generated
+"Dull food, I would not recommend it",0,generated
+"Frustrating app, it is complicated and full of bugs",0,handwritten
+"I really enjoyed the restaurant, it was reliable",1,generated
+The book was stylish and amazing,1,generated
+The staff were friendly and very helpful,1,handwritten
+The movie was uncomfortable and annoying,0,generated
+The restaurant was stale and dull,0,generated
+The product was boring,0,generated
+"I really disliked the course, it was slow",0,generated
+What a stylish show,1,generated
+The coffee was comfortable,1,generated
+The story was useless and boring,0,generated
+The laptop was confusing and mediocre,0,generated
+The course was great and excellent,1,generated
+What a annoying service,0,generated
+The food was slow,0,generated
+The movie was awful and terrible,0,generated
+A dirty hotel with noisy rooms and a broken shower,0,handwritten
+"Top notch service, five stars",1,handwritten
+The restaurant was fresh and enjoyable,1,generated
+The book was amazing and helpful,1,generated
+The story was bad and unpleasant,0,generated
+The service was terrific and great,1,generated
+The coffee was tasty and reliable,1,generated
+The teacher was dirty,0,generated
+"I hated this movie, the plot was boring and slow",0,handwritten
+"Pleasant teacher, I would recommend it",1,generated
+"Pleasant concert, I would recommend it",1,generated
+"I really enjoyed the product, it was wonderful",1,generated
+What a clean product,1,generated
+Superb sound quality and comfortable to wear,1,handwritten
+The coffee was horrible,0,generated
+Impatient teacher who rushes through everything,0,handwritten
+Gloomy atmosphere and bitter coffee,0,handwritten
+"Lovely restaurant, I would recommend it",1,generated
+What a disgusting delivery,0,generated
+The movie was great and brilliant,1,generated
+The show was awful and the crowd was rude,0,handwritten
+"Awful service, I would not recommend it",0,generated
+The show was beautiful,1,generated
+"I really enjoyed the course, it was helpful",1,generated
+The teacher was great and delicious,1,generated
+"Dreadful hotel, I would not recommend it",0,generated
+What a wonderful game,1,generated
+"Overpriced restaurant, I would not recommend it",0,generated
+The room was uncomfortable and ugly,0,generated
+What a bad concert,0,generated
+"Annoying app, I would not recommend it",0,generated
+The room was annoying,0,generated
+"I really enjoyed the restaurant, it was fresh",1,generated
+"Brilliant product, I would recommend it",1,generated
+"Dirty product, I would not recommend it",0,generated
+"Frustrating camera, I would not recommend it",0,generated
+"Pleasant course, I would recommend it",1,generated
+"Best pizza I have ever had, highly recommended",1,handwritten
+"I really disliked the laptop, it was dirty",0,generated
+The camera was useless and slow,0,generated
+"Friendly story, I would recommend it",1,generated
+"I really enjoyed the delivery, it was pleasant",1,generated
+What a uncomfortable delivery,0,generated
+What a enjoyable course,1,generated
+What a terrible teacher,0,generated
+The story was useless,0,generated
+"Very disappointed, the quality is much worse than advertised",0,handwritten
+What a horrible service,0,generated
+"Delicious concert, I would recommend it",1,generated
+What a lovely movie,1,generated
+The hotel was bad,0,generated
+What a excellent movie,1,generated
+Laggy performance and a dim display,0,handwritten
+"Overpriced, flimsy build and ugly design",0,handwritten
+What a perfect food,1,generated
+I am very unhappy with my purchase,0,handwritten
+Smooth performance and a gorgeous display,1,handwritten
+"Delicious laptop, I would recommend it",1,generated
+What a helpful product,1,generated
+"Not good at all, I was bored from the start",0,handwritten
+The phone was frustrating and stale,0,generated
+The film was tedious and badly shot,0,handwritten
+"Unpleasant room, I would not recommend it",0,generated
+"Disgusting coffee, I would not recommend it",0,generated
+The tutorial was helpful and well organised,1,handwritten
+"I absolutely loved this movie, the acting was brilliant",1,handwritten
+The service was bad,0,generated
+"Annoying camera, I would not recommend it",0,generated
+The laptop was amazing and terrific,1,generated
+"I really enjoyed the service, it was beautiful",1,generated
+The product was unreliable and annoying,0,generated
+What a outstanding phone,1,generated
+"The dessert was heavenly, I loved it",1,handwritten
+"I really disliked the camera, it was mediocre",0,generated
+"Rude neighbours and an unsafe, dirty area",0,handwritten
+The update made everything slower and worse,0,handwritten
+The course was confusing,0,generated
+"Tasty movie, I would recommend it",1,generated
+"This laptop is fast, light and reliable",1,handwritten
+The delivery was confusing and dreadful,0,generated
+"Fantastic game, I would recommend it",1,generated
+"Perfect room, I would recommend it",1,generated
+"I really enjoyed the coffee, it was delicious",1,generated
+"Pleasant movie, I would recommend it",1,generated
+What a noisy service,0,generated
+The hotel was confusing and useless,0,generated
+What a fresh teacher,1,generated
+What a inspiring book,1,generated
+"Mediocre laptop, I would not recommend it",0,generated
+"I really disliked the food, it was dirty",0,generated
+What a helpful course,1,generated
+"The interface is clean and intuitive, I love it",1,handwritten
+The game was disappointing,0,generated
+Fresh ingredients and a warm welcome,1,handwritten
+The tutorial was useless and badly organised,0,handwritten
+"I really enjoyed the hotel, it was tasty",1,generated
+"Slow refund and impolite staff, very dissatisfied",0,handwritten
+"I really enjoyed the coffee, it was stylish",1,generated
+"Disappointing service, I would not recommend it",0,generated
+The laptop was awful and poor,0,generated
+"Terrible phone, I would not recommend it",0,generated
+"Confusing restaurant, I would not recommend it",0,generated
+What a awful teacher,0,generated
+"Poor show, I would not recommend it",0,generated
+"Poor game, I would not recommend it",0,generated
+"I really enjoyed the room, it was fresh",1,generated
+"I really disliked the service, it was disappointing",0,generated
+"I really disliked the service, it was horrible",0,generated
+"Worst pizza I have ever had, avoid this place",0,handwritten
+"I really enjoyed the teacher, it was stylish",1,generated
+The laptop was terrible,0,generated
+What a pleasant product,1,generated
+What a ugly teacher,0,generated
+"I really enjoyed the delivery, it was smooth",1,generated
+"Dull game, I would not recommend it",0,generated
+The food was excellent and smooth,1,generated
+The show was impressive and fabulous,1,generated
+"I really disliked the food, it was stale",0,generated
+What a worthless service,0,generated
+The teacher was stylish,1,generated
+"Wonderful delivery, I would recommend it",1,generated
+The coffee was smooth,1,generated
+The coffee was lovely and enjoyable,1,generated
+"Helpful movie, I would recommend it",1,generated
+The book was terrific,1,generated
+The food was disgusting and bad,0,generated
+"Overpriced service, I would not recommend it",0,generated
+The product was horrible,0,generated
+The product was slow,0,generated
+"The interface is cluttered and confusing, I hate it",0,handwritten
+What a stylish restaurant,1,generated
+"Clean camera, I would recommend it",1,generated
+What a fantastic coffee,1,generated
+"Amazing product, it works perfectly and looks great",1,handwritten
+The room was slow,0,generated
+The concert was awesome and the crowd was fantastic,1,handwritten
+The product was great and clean,1,generated
+The room was noisy and confusing,0,generated
+"Friendly neighbours and a safe, lovely area",1,handwritten
+"I really enjoyed the laptop, it was tasty",1,generated
+What a brilliant phone,1,generated
+"I really disliked the restaurant, it was horrible",0,generated
+"Delicious coffee, I would recommend it",1,generated
+What a brilliant teacher,1,generated
+The new episode was fantastic and full of surprises,1,handwritten
+The story was excellent and fantastic,1,generated
+"Super comfortable shoes, perfect for long walks",1,handwritten
+"I really disliked the app, it was terrible",0,generated
+The product was inspiring and fresh,1,generated
+"I really disliked the service, it was poor",0,generated
+What a terrible concert,0,generated
+The hotel breakfast was fresh and plentiful,1,handwritten
+"I really disliked the concert, it was useless",0,generated
+What a terrific teacher,1,generated
+What a unpleasant hotel,0,generated
+The camera was excellent and lovely,1,generated
+"I really disliked the hotel, it was disgusting",0,generated
+The course was annoying and terrible,0,generated
+The story was annoying,0,generated
+"I really enjoyed the delivery, it was fantastic",1,generated
+"Brilliant room, I would recommend it",1,generated
+"Perfect service, I would recommend it",1,generated
+The phone was uncomfortable,0,generated
+What a worthless product,0,generated
+The laptop was excellent and superb,1,generated
+I would definitely recommend this to my friends,1,handwritten
+A noisy little cafe with terrible pastries,0,handwritten
+Wonderful teacher who explains everything patiently,1,handwritten
+"I really enjoyed the teacher, it was enjoyable",1,generated
+"I really disliked the camera, it was unpleasant",0,generated
+The staff were rude and unhelpful,0,handwritten
+The film was thrilling and beautifully shot,1,handwritten
+What a fabulous food,1,generated
+The game was great and outstanding,1,generated
+"Excellent customer support, they solved my issue quickly",1,handwritten
+The hotel was comfortable,1,generated
+"Clean show, I would recommend it",1,generated
+"Fantastic show, I would recommend it",1,generated
+The delivery was uncomfortable and ugly,0,generated
+"Wonderful product, I would recommend it",1,generated
+The service was impressive,1,generated
+What a cold laptop,0,generated
+The app was friendly,1,generated
+"Such a boring game, I stopped playing after ten minutes",0,handwritten
+The restaurant was smooth and outstanding,1,generated
+"Reliable hotel, I would recommend it",1,generated
+What a impressive movie,1,generated
+"I really enjoyed the teacher, it was pleasant",1,generated
+"Fantastic quality for the price, totally worth it",1,handwritten
+The seats were comfortable and the show was great,1,handwritten
+What a overpriced restaurant,0,generated
+What a dull concert,0,generated
+The book was dreadful,0,generated
+I enjoyed every minute of the concert,1,handwritten
+"Quick refund and polite staff, very satisfied",1,handwritten
+"Cheap movie, I would not recommend it",0,generated
+"Useless restaurant, I would not recommend it",0,generated
+"What a wonderful experience, I would happily come back",1,handwritten
+"I really disliked the game, it was unreliable",0,generated
+"Dirty restaurant, I would not recommend it",0,generated
+"I really disliked the show, it was unpleasant",0,generated
+The book was bad,0,generated
+"Great restaurant, I would recommend it",1,generated
+"Enjoyable movie, I would recommend it",1,generated
+"The park was clean, peaceful and beautiful",1,handwritten
+The camera was unpleasant,0,generated
+"Fresh delivery, I would recommend it",1,generated
+Really good camera and smooth gameplay,1,handwritten
+"I really enjoyed the room, it was fabulous",1,generated
+Terrific battery life and a very bright screen,1,handwritten
+What a great game,1,generated
+"I really enjoyed the course, it was clean",1,generated
+What a boring phone,0,generated
+The food was fabulous,1,generated
+The camera was annoying and boring,0,generated
+"Fabulous room, I would recommend it",1,generated
+What a helpful room,1,generated
+What a terrible book,0,generated
+"Terrible app, I would not recommend it",0,generated
+The laptop was rude and cheap,0,generated
+"Terrible product, it stopped working after two days",0,handwritten
+The coffee was wonderful and fantastic,1,generated
+"I really enjoyed the course, it was comfortable",1,generated
+"Worthless movie, I would not recommend it",0,generated
+"Superb camera, I would recommend it",1,generated
+The show was fabulous,1,generated
+"Helpful laptop, I would recommend it",1,generated
+What a uncomfortable story,0,generated
+"Comfortable laptop, I would recommend it",1,generated
+What a bad game,0,generated
+What a fabulous game,1,generated
+"A total mess, I wanted my money back",0,handwritten
+"I really disliked the teacher, it was mediocre",0,generated
+"The course was confusing, boring and badly explained",0,handwritten
+"Annoying course, I would not recommend it",0,generated
+What a ugly camera,0,generated
+Unhappy with the speed and the quality of the print,0,handwritten
+"Noisy service, I would not recommend it",0,generated
+"Worthless concert, I would not recommend it",0,generated
+The course was useless and frustrating,0,generated
+The app was amazing,1,generated
+The game was enjoyable,1,generated
+The food was clean and comfortable,1,generated
+The game was smooth and outstanding,1,generated
+The restaurant was boring,0,generated
+I am very happy with my purchase,1,handwritten
+"I really disliked the teacher, it was ugly",0,generated
+"Excellent trip, the guide was knowledgeable and kind",1,handwritten
+"I really enjoyed the service, it was superb",1,generated
+"Comfortable story, I would recommend it",1,generated
+"Helpful service, I would recommend it",1,generated
+The service was slow,0,generated
+Happy with the speed and the quality of the print,1,handwritten
+The workshop was a waste of time,0,handwritten
+The room was cold,0,generated
+"I really enjoyed the laptop, it was friendly",1,generated
+The show was amazing,1,generated
+"I really disliked the camera, it was stale",0,generated
+The teacher was delightful and fresh,1,generated
+What a smooth laptop,1,generated
+What a beautiful show,1,generated
+What a dirty movie,0,generated
+The room was disgusting and boring,0,generated
+"The movie was funny, heartwarming and entertaining",1,handwritten
+What a ugly service,0,generated
+What a great story,1,generated
+"Delightful camera, I would recommend it",1,generated
+The book was inspiring,1,generated
+"Stylish show, I would recommend it",1,generated
+"I really disliked the product, it was unreliable",0,generated
+The game was worthless and dull,0,generated
+What a comfortable laptop,1,generated
+The service was horrible and frustrating,0,generated
+"I really enjoyed the restaurant, it was superb",1,generated
+The food was fabulous and impressive,1,generated
+"I really disliked the delivery, it was ugly",0,generated
+The concert was terrific and clean,1,generated
+"I really disliked the show, it was dull",0,generated
+"Terrible trip, the guide was late and rude",0,handwritten
+What a wonderful service,1,generated
+The room was terrific and outstanding,1,generated
+The camera was boring and slow,0,generated
+Poor battery life and a very dull screen,0,handwritten
+"I really enjoyed the service, it was great",1,generated
+What a wonderful show,1,generated
+The camera was fantastic and tasty,1,generated
+What a cold coffee,0,generated
+"I really enjoyed the camera, it was terrific",1,generated
+The show was friendly and fresh,1,generated
+The movie was brilliant,1,generated
+What a smooth camera,1,generated
+"Helpful show, I would recommend it",1,generated
+"I really disliked the book, it was useless",0,generated
+"I really disliked the teacher, it was disgusting",0,generated
+The show was frustrating,0,generated
+The show was ugly,0,generated
+"I really disliked the app, it was slow",0,generated
+What a dreadful phone,0,generated
+"Friendly laptop, I would recommend it",1,generated
+What a dirty laptop,0,generated
+The story was delicious and lovely,1,generated
+The game was terrific and outstanding,1,generated
+A charming little cafe with excellent pastries,1,handwritten
+What a terrific hotel,1,generated
+"I really enjoyed the show, it was inspiring",1,generated
+What a frustrating phone,0,generated
+What a noisy show,0,generated
+What a uncomfortable hotel,0,generated
+What a rude product,0,generated
+What a horrible product,0,generated
+The food was bad,0,generated
+What a worthless laptop,0,generated
+"I really disliked the hotel, it was annoying",0,generated
+"I really disliked the app, it was bad",0,generated
+The course was terrific,1,generated
+"I really disliked the course, it was overpriced",0,generated
+The laptop was slow,0,generated
+"Mediocre movie, I would not recommend it",0,generated
+It failed to meet my expectations in every way,0,handwritten
+What a smooth movie,1,generated
+The course was annoying,0,generated
+"Dreadful room, I would not recommend it",0,generated
+"Slow restaurant, I would not recommend it",0,generated
+"I really disliked the game, it was cold",0,generated
+The restaurant was terrific and comfortable,1,generated
+"Friendly show, I would recommend it",1,generated
+The game was noisy and dreadful,0,generated
+The service was impressive and delicious,1,generated
+The laptop was comfortable and perfect,1,generated
+"Mediocre book, I would not recommend it",0,generated
+What a amazing camera,1,generated
+What a beautiful restaurant,1,generated
+The course was enjoyable and delicious,1,generated
+The course was cold,0,generated
+The phone was amazing and wonderful,1,generated
+"Bad game, I would not recommend it",0,generated
+The service was friendly,1,generated
+The movie was perfect,1,generated
+"Bad sound, bad battery, bad price",0,handwritten
+"Fantastic laptop, I would recommend it",1,generated
+"Frustrating app, I would not recommend it",0,generated
+"Disappointing phone, I would not recommend it",0,generated
+The app was useless and ugly,0,generated
+What a great teacher,1,generated
+What a dreadful restaurant,0,generated
+"Annoying teacher, I would not recommend it",0,generated
+"Lovely movie, I would recommend it",1,generated
+What a wonderful course,1,generated
+"Dreadful concert, I would not recommend it",0,generated
+The movie was superb,1,generated
+"Overpriced phone, I would not recommend it",0,generated
+"A masterpiece, I was moved to tears in the best way",1,handwritten
+"Hated the design, it feels cheap",0,handwritten
+The service was unpleasant,0,generated
+What a stale phone,0,generated
+The concert was delicious,1,generated
+"I really disliked the phone, it was frustrating",0,generated
+"Reliable, affordable and very well made",1,handwritten
+"I really enjoyed the movie, it was clean",1,generated
+"Poor quality for the price, a complete waste of money",0,handwritten
+The room was stylish,1,generated
+Uncomfortable shoes that hurt my feet after an hour,0,handwritten
+"Fabulous course, I would recommend it",1,generated
+The concert was impressive and terrific,1,generated
+"Inspiring game, I would recommend it",1,generated
+What a outstanding product,1,generated
+Delivery was fast and the packaging was neat,1,handwritten
+Perfect fit and the fabric feels soft,1,handwritten
+"Not bad at all, actually I really enjoyed it",1,handwritten
+What a fabulous delivery,1,generated
+"Superb restaurant, I would recommend it",1,generated
+The game was delicious and clean,1,generated
+What a unreliable concert,0,generated
+The coffee was overpriced and cheap,0,generated
+"Reliable teacher, I would recommend it",1,generated
+"Boring laptop, I would not recommend it",0,generated
+Wrong size and the fabric feels rough,0,handwritten
+The workshop was useful and inspiring,1,handwritten
+What a beautiful delivery,1,generated
+"I really disliked the concert, it was annoying",0,generated
+What a reliable product,1,generated
+What a slow delivery,0,generated
+What a clean restaurant,1,generated
+What a unpleasant delivery,0,generated
+The game was dreadful,0,generated
+Easy to install and works like a charm,1,handwritten
+What a poor delivery,0,generated
+What a noisy book,0,generated
+The laptop was fantastic,1,generated
+"I really disliked the book, it was confusing",0,generated
+The movie was fantastic and tasty,1,generated
+"I really enjoyed the course, it was perfect",1,generated
+"I really disliked the service, it was terrible",0,generated
+The phone was tasty and amazing,1,generated
+The laptop was amazing and perfect,1,generated
+This book is inspiring and beautifully written,1,handwritten
+The food was inspiring and beautiful,1,generated
+"I really disliked the camera, it was terrible",0,generated
+The product was dreadful and noisy,0,generated
+The teacher was useless,0,generated
+I am furious about the results,0,handwritten
+The coffee was wonderful,1,generated
+"I really disliked the course, it was unpleasant",0,generated
+The camera was slow,0,generated
+The phone was unpleasant,0,generated
+"Beautiful course, I would recommend it",1,generated
+"Fantastic coffee, I would recommend it",1,generated
+The teacher was helpful,1,generated
+"The movie was predictable, dull and too long",0,handwritten
+The book was wonderful,1,generated
+"I really enjoyed the course, it was brilliant",1,generated
+The food was cold and the service was terrible,0,handwritten
+What a useless teacher,0,generated
+"Loved the design, it feels premium",1,handwritten
+"Great value, sturdy build and stylish design",1,handwritten
+The room was boring and confusing,0,generated
+What a terrific phone,1,generated
+"I really enjoyed the show, it was tasty",1,generated
+The concert was clean and inspiring,1,generated
+The delivery was delightful,1,generated
+Brilliant performance by the entire cast,1,handwritten
+"Poor camera, I would not recommend it",0,generated
+"I really disliked the course, it was dull",0,generated
+The room was wonderful,1,generated
+The product was frustrating,0,generated
+"I really enjoyed the story, it was helpful",1,generated
+The hotel was frustrating and awful,0,generated
+"I really enjoyed the coffee, it was brilliant",1,generated
+The teacher was overpriced and useless,0,generated
+The concert was dirty and noisy,0,generated
+What a cheap teacher,0,generated
+What a perfect room,1,generated
+"Awful phone, the battery dies in a few hours",0,handwritten
+The laptop was unpleasant,0,generated
+What a great food,1,generated
+"I really disliked the book, it was boring",0,generated
+"I really disliked the hotel, it was noisy",0,generated
+This book is dull and badly written,0,handwritten
+"The course was clear, engaging and easy to follow",1,handwritten
+"I really enjoyed the concert, it was great",1,generated
+I am thrilled with the results,1,handwritten
+The app was boring,0,generated
+The app was unpleasant,0,generated
+What a inspiring product,1,generated
+"I really enjoyed the book, it was delicious",1,generated
+It exceeded my expectations in every way,1,handwritten
+"I really enjoyed the concert, it was fabulous",1,generated
+The concert was wonderful and excellent,1,generated
+The service was helpful and terrific,1,generated
+The camera was unpleasant and awful,0,generated
+What a confusing course,0,generated
+The story was poor,0,generated
+The camera was fresh,1,generated
+The movie was enjoyable and fabulous,1,generated
+What a superb show,1,generated
+What a cold product,0,generated
+"Uncomfortable camera, I would not recommend it",0,generated
+The seats were cramped and the show was dreadful,0,handwritten
+The book was boring,0,generated
+The food was delicious and the service was excellent,1,handwritten
+What a boring room,0,generated
+Ugly design and a cheap feel,0,handwritten
+The camera was delightful,1,generated
+"Such a fun game, I can't stop playing",1,handwritten
+"Annoying food, I would not recommend it",0,generated
+What a unreliable service,0,generated
+The camera was overpriced and ugly,0,generated
+The product was unreliable,0,generated
+I would never recommend this to anyone,0,handwritten
+"I really enjoyed the course, it was impressive",1,generated
+The movie was friendly,1,generated
+The service was brilliant,1,generated
+A delightful hotel with clean rooms and a lovely view,1,handwritten
+The service was clean and fresh,1,generated
+The book was mediocre,0,generated
+The concert was friendly,1,generated
+"I really enjoyed the concert, it was smooth",1,generated
+What a unreliable game,0,generated
+"I really disliked the game, it was cheap",0,generated
+The food was mediocre and dirty,0,generated
+"Awful show, I would not recommend it",0,generated
+"Outstanding app, I would recommend it",1,generated
+The show was horrible and terrible,0,generated
+The phone was brilliant,1,generated
+The service was useless,0,generated
+"I really disliked the product, it was boring",0,generated
+"Wonderful gift, my mother was delighted",1,handwritten
+"Rude phone, I would not recommend it",0,generated
+What a unpleasant restaurant,0,generated
+The course was delicious,1,generated
+Really impressed by how simple the app is to use,1,handwritten
+"Pleasant restaurant, I would recommend it",1,generated
+What a frustrating show,0,generated
+"I really enjoyed the concert, it was delicious",1,generated
+What a stylish laptop,1,generated
+The camera was inspiring,1,generated
+The story was mediocre and dreadful,0,generated
+"I really disliked the course, it was boring",0,generated
+The hotel was boring and frustrating,0,generated
+What a pleasant game,1,generated
+The movie was comfortable and pleasant,1,generated
+"Delightful concert, I would recommend it",1,generated
+"Bad service, one star",0,handwritten
+The room was disappointing and useless,0,generated
+Weak performance by the whole cast,0,handwritten
+The phone was bad,0,generated
+"Tasty coffee, I would recommend it",1,generated
+"I really enjoyed the service, it was smooth",1,generated
+The product was terrible,0,generated
+What a smooth food,1,generated
+Lovely soundtrack and stunning visuals,1,handwritten
+Horrible sound quality and uncomfortable to wear,0,handwritten
+Stale ingredients and a cold welcome,0,handwritten
+The app was great and pleasant,1,generated
+The coffee was useless and unpleasant,0,generated
+The hotel breakfast was cold and tiny,0,handwritten
